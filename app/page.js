@@ -357,27 +357,27 @@ const testimonials = [
 
 const galleryImages = [
   {
-    src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+    src: "/images/gallery-1.jpg",
     alt: "فضای داخلی رستوران"
   },
   {
-    src: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80",
+    src: "/images/gallery-2.jpg",
     alt: "چیدمان میز سرو"
   },
   {
-    src: "https://images.unsplash.com/photo-1473093226795-af9932fe5856?auto=format&fit=crop&w=1200&q=80",
+    src: "/images/gallery-3.jpg",
     alt: "سالاد تازه"
   },
   {
-    src: "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=1200&q=80",
+    src: "/images/gallery-4.jpg",
     alt: "پاستای مدیترانه‌ای"
   },
   {
-    src: "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1200&q=80",
+    src: "/images/gallery-5.jpg",
     alt: "آشپزخانه حرفه‌ای"
   },
   {
-    src: "https://images.unsplash.com/photo-1498579809087-ef1e558fd1da?auto=format&fit=crop&w=1200&q=80",
+    src: "/images/gallery-6.jpg",
     alt: "استیک گریل شده"
   }
 ];
@@ -606,7 +606,7 @@ export default function HomePage() {
               <div className="absolute -left-6 top-10 hidden h-28 w-28 rounded-full border border-white/70 bg-white/70 shadow-soft lg:block" />
               <div className="relative overflow-hidden rounded-[2.5rem] shadow-soft">
                 <img
-                  src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80"
+                  src="/images/gallery-1.jpg"
                   alt="فضای رستوران آتریا"
                   className="h-full w-full object-cover"
                 />
